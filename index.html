@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - A sua loja de tecnologia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">🛒 TechStore</div>
+        <button id="menu-toggle">☰</button>
+        <nav id="menu">
+            <ul>
+                <li><a href="#produtos">Produtos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <div class="acoes-nav">
+                <input type="text" id="busca" placeholder="🔍 Buscar produtos...">
+                <button id="btn-tema">🌙 Modo Escuro</button>
+                <button id="btn-carrinho">🛒 Carrinho (<span id="contador-carrinho">0</span>)</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div id="toast" class="escondido">Produto adicionado ao carrinho! 🔔</div>
+
+        <aside id="carrinho-lateral" class="escondido">
+            <h2>Seu Carrinho</h2>
+            <div id="itens-carrinho"></div>
+            <div class="total-carrinho">Total: R$ <span id="valor-total">0.00</span></div>
+            <button id="btn-finalizar">💳 Finalizar Compra</button>
+            <button id="btn-fechar-carrinho">Fechar</button>
+        </aside>
+
+        <section id="banner">
+            <h1>Bem-vindo à TechStore</h1>
+            <p>Os melhores equipamentos de tecnologia com os melhores preços!</p>
+        </section>
+
+        <section id="filtros">
+            <button class="btn-filtro ativo" data-categoria="todos">Todos</button>
+            <button class="btn-filtro" data-categoria="celulares">Celulares</button>
+            <button class="btn-filtro" data-categoria="notebooks">Notebooks</button>
+            <button class="btn-filtro" data-categoria="acessorios">Acessórios</button>
+        </section>
+
+        <section id="produtos-container">
+            </section>
+    </main>
+
+    <footer id="contato">
+        <section class="contato-info">
+            <h2>Fale Conosco 📞</h2>
+            <p>Email: contato@techstore.com.br</p>
+            <p>Telefone: (11) 99999-9999</p>
+        </section>
+        <section class="cadastro">
+            <h2>Cadastre-se 📝</h2>
+            <form id="form-cadastro">
+                <input type="text" placeholder="Seu Nome" required>
+                <input type="email" placeholder="Seu E-mail" required>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
